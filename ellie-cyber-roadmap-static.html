@@ -41,8 +41,8 @@ button.pill{border-radius:999px;padding:10px 16px}
 @keyframes pulse{from{transform:scale(1)}to{transform:scale(1.5)}}
 @media (prefers-reduced-motion:reduce){.listen.playing .dot{animation:none}}
 .hero{border-radius:28px;overflow:hidden;background:linear-gradient(135deg,#6D28D9,#9333EA);color:#fff;box-shadow:0 10px 30px rgba(20,33,61,.25)}
-.hero img{width:100%;height:224px;object-fit:cover;object-position:70% 30%;display:block}
-@media(min-width:640px){.hero img{height:288px}}
+.hero>img{width:100%;height:224px;object-fit:cover;object-position:70% 30%;display:block}
+@media(min-width:640px){.hero>img{height:288px}}
 .hero-body{padding:20px 20px 24px}
 @media(min-width:640px){.hero-body{padding:20px 32px 28px}}
 .eyebrow{font-size:14px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0}
@@ -154,7 +154,7 @@ label.field{font-weight:800;font-size:14px;display:block;margin-top:14px}
 footer{margin-top:40px;font-size:14px;color:var(--dim)}
 footer a{color:var(--accent);font-weight:800}
 .hero-top{display:flex;align-items:center;gap:12px}
-.ellie-logo{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid #fff;flex:none}
+.hero .ellie-logo{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid #fff;flex:none}
 .hidden{display:none!important}
 </style>
 </head>
